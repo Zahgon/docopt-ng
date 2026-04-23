@@ -121,7 +121,7 @@ class _Pattern:
 
     @property
     def name(self) -> str | None:
-        return self._name
+        pass
 
     def __eq__(self, other) -> bool:
         return repr(self) == repr(other)
@@ -319,7 +319,7 @@ class _Option(_LeafPattern):
 
     @property
     def name(self) -> str | None:
-        return self.longer or self.short
+        pass
 
     def __repr__(self) -> str:
         return "Option(%r, %r, %r, %r)" % (
